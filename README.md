@@ -225,6 +225,7 @@ Most of the websites are just for fun and some are very useful for specific purp
 * [https://foodindex.co](https://foodindex.co/) : Search a product, ingredient, additive or supplement. Straight answers on allergens, diets and E-numbers, backed by real data and cited evidence. Includes a free recipe nutrition calculator: type ingredients in plain language, get calories, protein and other macros per serving. :free:
 * [https://fancytextgenie.com](https://fancytextgenie.com/) : Type once and copy your text in 500+ Unicode styles (cursive, bold, gothic, bubble, small caps, glitch and more) for bios, usernames and posts. Runs in the browser, no signup. :free:
 
+
 ## G :
 * [http://gizoogle.net](http://gizoogle.net/) : Translate your words into Snoop Dogg style gangsta.
 * [https://getnada.com](https://getnada.com/) : Don't give your original mail-ids, instead use this site for lifetime/temporary fake mails requiring nothing and saving your privacy
